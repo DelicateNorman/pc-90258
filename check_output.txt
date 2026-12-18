@@ -1,0 +1,10 @@
+rank 2: 68 coordinates exact, 66 positive rays, coefficient > 1/9; denominator bits 814
+rank 3: 68 coordinates exact, 66 positive rays, coefficient > 1/16; denominator bits 908
+rank 4: 68 coordinates exact, 66 positive rays, coefficient > 1/10; denominator bits 806
+rank 2: all 38416 projected integer coefficients vanish
+rank 3: all 38416 projected integer coefficients vanish
+rank 4: all 38416 projected integer coefficients vanish
+rank 4: all 38416 projected integer coefficients vanish
+Null direction in the first rank-four vector accepted.
+12 corrupted identities rejected: weight, complement, spin transpose and vector.
+31 layer spectra sets and 248 channel outputs checked at every rank.
